@@ -1,9 +1,62 @@
 {
   "version": 1,
-  "publishedAt": "2026-11-28T02:14:01Z",
-  "date": "2026-11-28",
+  "publishedAt": "2026-11-29T02:32:50Z",
+  "date": "2026-11-29",
   "purpose": "Help working project managers decide what deserves attention across Project Loops.",
   "logs": [
+    {
+      "changes": [
+        {
+          "field": "What we learn",
+          "before": [
+            "The demo recorded no opens in the latest daily window",
+            "The practice review queue stayed empty"
+          ],
+          "after": [
+            "No visitors entered either measured funnel",
+            "The practice review stayed closed"
+          ],
+          "reason": "With no measured visitors entering either funnel, today’s counts cannot show whether the starter or demo was easy to find. There is no outstanding review decision.",
+          "evidence": [
+            "Daily production traffic",
+            "Daily interactions and visitor funnels",
+            "Question queue totals",
+            "Saved completions by mode"
+          ]
+        }
+      ],
+      "publishedAt": "2026-11-29T02:32:50Z",
+      "coverage": {
+        "feedback": "available",
+        "development": "available",
+        "operations": "available",
+        "analytics": "changed",
+        "errors": "unavailable",
+        "practice": "unchanged"
+      },
+      "findings": [
+        {
+          "title": "No visitors entered either measured funnel",
+          "detail": "The daily traffic report counted zero visitors and pageviews. The interaction report recorded zero homepage and About visitors, zero starter or offer clicks, and zero demo or log opens.",
+          "why": "With no measured visitors entering either funnel, today’s counts cannot show whether the starter or demo was easy to find.",
+          "evidence": [
+            "Daily production traffic",
+            "Daily interactions and visitor funnels"
+          ]
+        },
+        {
+          "title": "The practice review stayed closed",
+          "detail": "No question reports arrived and the queue remained empty. There were zero saved practice and mock completions.",
+          "why": "There is no outstanding review decision.",
+          "evidence": [
+            "Question queue totals",
+            "Saved completions by mode"
+          ]
+        }
+      ],
+      "nextActions": [],
+      "impact": "changed"
+    },
     {
       "changes": [
         {
@@ -398,23 +451,21 @@
   },
   "highlights": [
     {
-      "title": "The demo recorded no opens in the latest daily window",
-      "detail": "One visitor reached About and none opened the demo. One visitor reached the homepage and none followed the starter link. All six tracked interaction counts were zero.",
-      "why": "The previous edition recorded one demo open. With one measured About visitor in each window, there is too little evidence to change the page.",
+      "title": "No visitors entered either measured funnel",
+      "detail": "The daily traffic report counted zero visitors and pageviews. The interaction report recorded zero homepage and About visitors, zero starter or offer clicks, and zero demo or log opens.",
+      "why": "With no measured visitors entering either funnel, today’s counts cannot show whether the starter or demo was easy to find.",
       "evidence": [
-        "Daily interaction report",
-        "Visitor funnels",
-        "Previous edition"
+        "Daily production traffic",
+        "Daily interactions and visitor funnels"
       ]
     },
     {
-      "title": "The practice review queue stayed empty",
-      "detail": "There were no new question reports or saved practice or mock completions in the daily window. The practice page responded during the site check.",
-      "why": "The previous review is complete and the queue requires no follow-up today.",
+      "title": "The practice review stayed closed",
+      "detail": "No question reports arrived and the queue remained empty. There were zero saved practice and mock completions.",
+      "why": "There is no outstanding review decision.",
       "evidence": [
-        "Question report totals",
-        "Saved results by mode",
-        "Practice page check"
+        "Question queue totals",
+        "Saved completions by mode"
       ]
     }
   ],
