@@ -1,9 +1,64 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-05T02:11:41Z",
-  "date": "2026-12-05",
+  "publishedAt": "2026-12-07T03:01:04Z",
+  "date": "2026-12-07",
   "purpose": "Help working project managers decide what deserves attention across Project Loops.",
   "logs": [
+    {
+      "changes": [
+        {
+          "field": "What we learn",
+          "before": [
+            "A full week with no recorded production visits",
+            "The practice review queue remains empty"
+          ],
+          "after": [
+            "Traffic totals are available, but interaction counts are missing",
+            "No practice reports need an owner decision"
+          ],
+          "reason": "The next daily run should check whether interaction reporting has recovered before drawing conclusions about the starter or demo. The prior question review remains complete.",
+          "evidence": [
+            "Daily and weekly production traffic",
+            "Daily interaction report status",
+            "Question queue totals",
+            "Saved completions by mode",
+            "Live site checks"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-07T03:01:04Z",
+      "coverage": {
+        "feedback": "available",
+        "development": "available",
+        "operations": "available",
+        "analytics": "unavailable",
+        "errors": "unavailable",
+        "practice": "unchanged"
+      },
+      "findings": [
+        {
+          "title": "Traffic totals are available, but interaction counts are missing",
+          "detail": "Production traffic recorded zero visitors and pageviews in both the day and the week ending on 7 December at 07:00 Vietnam time. The separate daily interaction report was unavailable. Clicks, opens and both visitor funnels are unknown.",
+          "why": "The next daily run should check whether interaction reporting has recovered before drawing conclusions about the starter or demo.",
+          "evidence": [
+            "Daily and weekly production traffic",
+            "Daily interaction report status"
+          ]
+        },
+        {
+          "title": "No practice reports need an owner decision",
+          "detail": "The question queue was empty, no new reports arrived and there were zero saved practice or mock completions in the daily window. The homepage, practice pages and health endpoint responded successfully.",
+          "why": "The prior question review remains complete.",
+          "evidence": [
+            "Question queue totals",
+            "Saved completions by mode",
+            "Live site checks"
+          ]
+        }
+      ],
+      "nextActions": [],
+      "impact": "changed"
+    },
     {
       "changes": [
         {
@@ -795,25 +850,24 @@
     "feedback": "available",
     "development": "available",
     "operations": "available",
-    "analytics": "unchanged",
+    "analytics": "unavailable",
     "errors": "unavailable",
     "practice": "unchanged"
   },
   "highlights": [
     {
-      "title": "A full week with no recorded production visits",
-      "detail": "The seven-day traffic window ending on 5 December at 07:00 Vietnam time recorded zero visitors and zero pageviews. In the separate daily interaction window, neither the homepage nor About recorded any visitors. All six tracked clicks and opens were zero.",
-      "why": "The week supplies no visitor journeys from which to judge the starter link or demo.",
+      "title": "Traffic totals are available, but interaction counts are missing",
+      "detail": "Production traffic recorded zero visitors and pageviews in both the day and the week ending on 7 December at 07:00 Vietnam time. The separate daily interaction report was unavailable. Clicks, opens and both visitor funnels are unknown.",
+      "why": "The next daily run should check whether interaction reporting has recovered before drawing conclusions about the starter or demo.",
       "evidence": [
-        "Weekly and daily production traffic",
-        "Daily interaction counts",
-        "Visitor funnels"
+        "Daily and weekly production traffic",
+        "Daily interaction report status"
       ]
     },
     {
-      "title": "The practice review queue remains empty",
-      "detail": "No question reports arrived and no saved practice or mock completions were recorded in the daily window. The practice page and health endpoint responded successfully.",
-      "why": "The previous question review is complete and there is no new report to assign.",
+      "title": "No practice reports need an owner decision",
+      "detail": "The question queue was empty, no new reports arrived and there were zero saved practice or mock completions in the daily window. The homepage, practice pages and health endpoint responded successfully.",
+      "why": "The prior question review remains complete.",
       "evidence": [
         "Question queue totals",
         "Saved completions by mode",
