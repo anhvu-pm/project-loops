@@ -1,9 +1,64 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-07T03:01:04Z",
-  "date": "2026-12-07",
+  "publishedAt": "2026-12-09T02:35:17Z",
+  "date": "2026-12-09",
   "purpose": "Help working project managers decide what deserves attention across Project Loops.",
   "logs": [
+    {
+      "changes": [
+        {
+          "field": "What we learn",
+          "before": [
+            "Traffic totals are available, but interaction counts are missing",
+            "No practice reports need an owner decision"
+          ],
+          "after": [
+            "The daily log was opened three times",
+            "One visitor accounted for five production pageviews"
+          ],
+          "reason": "The log drew interaction. Three opens may come from one person, so this is too little evidence to change the starter or demo. Measured traffic resumed after several quiet days. The practice queue remains empty, with no saved practice or mock completions in the daily window.",
+          "evidence": [
+            "Daily interaction report",
+            "Visitor funnels",
+            "Production traffic reports",
+            "Question queue totals",
+            "Saved completions by mode"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-09T02:35:17Z",
+      "coverage": {
+        "feedback": "available",
+        "development": "available",
+        "operations": "available",
+        "analytics": "changed",
+        "errors": "unavailable",
+        "practice": "unchanged"
+      },
+      "findings": [
+        {
+          "title": "The daily log was opened three times",
+          "detail": "Interaction reporting resumed. The daily report counted three log opens and zero demo opens or tracked link clicks. One homepage visitor entered the starter funnel and one About visitor entered the demo funnel. Neither completed the next step.",
+          "why": "The log drew interaction. Three opens may come from one person, so this is too little evidence to change the starter or demo.",
+          "evidence": [
+            "Daily interaction report",
+            "Visitor funnels"
+          ]
+        },
+        {
+          "title": "One visitor accounted for five production pageviews",
+          "detail": "The daily and seven-day traffic windows ending on 9 December at 07:00 Vietnam time each recorded one visitor and five pageviews. The previous daily window had no recorded visits.",
+          "why": "Measured traffic resumed after several quiet days. The practice queue remains empty, with no saved practice or mock completions in the daily window.",
+          "evidence": [
+            "Production traffic reports",
+            "Question queue totals",
+            "Saved completions by mode"
+          ]
+        }
+      ],
+      "nextActions": [],
+      "impact": "changed"
+    },
     {
       "changes": [
         {
@@ -795,83 +850,34 @@
         }
       ],
       "impact": "changed"
-    },
-    {
-      "changes": [
-        {
-          "field": "What we learn",
-          "before": [],
-          "after": [
-            "The homepage leads to PMP PrepLoop"
-          ],
-          "reason": "A working link lets us run the discovery test. Observing a visitor will show whether the link is easy to find.",
-          "evidence": [
-            "Homepage navigation check",
-            "Practice page check",
-            "Discovery experiment"
-          ]
-        },
-        {
-          "field": "Next Actions",
-          "before": [],
-          "after": [
-            "Proposed: Observe one project manager finding PMP PrepLoop"
-          ],
-          "reason": "The published action list reflects new proposals and the recorded owner decisions. Publication does not execute an action.",
-          "evidence": [
-            "Tracked actions and reviewed proposals"
-          ]
-        }
-      ],
-      "publishedAt": "2026-11-23T15:41:30Z",
-      "coverage": {
-        "feedback": "none",
-        "development": "available",
-        "operations": "available",
-        "analytics": "unavailable",
-        "errors": "unavailable",
-        "practice": "unavailable"
-      },
-      "findings": [
-        {
-          "title": "The homepage leads to PMP PrepLoop",
-          "detail": "The homepage links to the practice product and the destination responded during this check. A first-click observation from a project manager is still outstanding.",
-          "evidence": [
-            "Homepage navigation check",
-            "Practice page check",
-            "Discovery experiment"
-          ]
-        }
-      ],
-      "impact": "initial"
     }
   ],
   "coverage": {
     "feedback": "available",
     "development": "available",
     "operations": "available",
-    "analytics": "unavailable",
+    "analytics": "changed",
     "errors": "unavailable",
     "practice": "unchanged"
   },
   "highlights": [
     {
-      "title": "Traffic totals are available, but interaction counts are missing",
-      "detail": "Production traffic recorded zero visitors and pageviews in both the day and the week ending on 7 December at 07:00 Vietnam time. The separate daily interaction report was unavailable. Clicks, opens and both visitor funnels are unknown.",
-      "why": "The next daily run should check whether interaction reporting has recovered before drawing conclusions about the starter or demo.",
+      "title": "The daily log was opened three times",
+      "detail": "Interaction reporting resumed. The daily report counted three log opens and zero demo opens or tracked link clicks. One homepage visitor entered the starter funnel and one About visitor entered the demo funnel. Neither completed the next step.",
+      "why": "The log drew interaction. Three opens may come from one person, so this is too little evidence to change the starter or demo.",
       "evidence": [
-        "Daily and weekly production traffic",
-        "Daily interaction report status"
+        "Daily interaction report",
+        "Visitor funnels"
       ]
     },
     {
-      "title": "No practice reports need an owner decision",
-      "detail": "The question queue was empty, no new reports arrived and there were zero saved practice or mock completions in the daily window. The homepage, practice pages and health endpoint responded successfully.",
-      "why": "The prior question review remains complete.",
+      "title": "One visitor accounted for five production pageviews",
+      "detail": "The daily and seven-day traffic windows ending on 9 December at 07:00 Vietnam time each recorded one visitor and five pageviews. The previous daily window had no recorded visits.",
+      "why": "Measured traffic resumed after several quiet days. The practice queue remains empty, with no saved practice or mock completions in the daily window.",
       "evidence": [
+        "Production traffic reports",
         "Question queue totals",
-        "Saved completions by mode",
-        "Live site checks"
+        "Saved completions by mode"
       ]
     }
   ],
