@@ -1,9 +1,67 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-12T02:55:30Z",
-  "date": "2026-12-12",
+  "publishedAt": "2026-12-13T02:20:44Z",
+  "date": "2026-12-13",
   "purpose": "Help working project managers decide what deserves attention across Project Loops.",
   "logs": [
+    {
+      "changes": [
+        {
+          "field": "What we learn",
+          "before": [
+            "No new visits after yesterday’s two About visitors",
+            "The practice review queue stayed empty"
+          ],
+          "after": [
+            "A second consecutive day with zero production visitors",
+            "No new practice reports or saved completions"
+          ],
+          "reason": "Nobody entered the homepage or About funnel, so neither path yielded new evidence for a change. The earlier question review is complete. No follow-up is due from that review.",
+          "evidence": [
+            "Daily and weekly production traffic",
+            "Daily interaction counts",
+            "Visitor funnels",
+            "Previous edition",
+            "Question queue totals",
+            "Saved completions by mode"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-13T02:20:44Z",
+      "coverage": {
+        "feedback": "available",
+        "development": "available",
+        "operations": "available",
+        "analytics": "unchanged",
+        "errors": "unavailable",
+        "practice": "unchanged"
+      },
+      "findings": [
+        {
+          "title": "A second consecutive day with zero production visitors",
+          "detail": "Daily traffic was zero visitors and zero pageviews for the day ending at 07:00 Vietnam time. The seven-day total held at three visitors and seven pageviews. In the separate daily interaction report, all tracked clicks and opens were zero.",
+          "why": "Nobody entered the homepage or About funnel, so neither path yielded new evidence for a change.",
+          "evidence": [
+            "Daily and weekly production traffic",
+            "Daily interaction counts",
+            "Visitor funnels",
+            "Previous edition"
+          ]
+        },
+        {
+          "title": "No new practice reports or saved completions",
+          "detail": "The daily review found zero saved practice completions, zero saved mock completions and no new question reports. The review queue remains empty.",
+          "why": "The earlier question review is complete. No follow-up is due from that review.",
+          "evidence": [
+            "Question queue totals",
+            "Saved completions by mode",
+            "Previous edition"
+          ]
+        }
+      ],
+      "nextActions": [],
+      "impact": "changed"
+    },
     {
       "changes": [
         {
@@ -767,90 +825,21 @@
       ],
       "nextActions": [],
       "impact": "changed"
-    },
-    {
-      "changes": [
-        {
-          "field": "What we learn",
-          "before": [
-            "One practice question report still needs a decision",
-            "Traffic and visitor actions now have separate measures",
-            "No saved practice or mock completions in the daily window"
-          ],
-          "after": [
-            "One homepage visitor followed the free starter link",
-            "Pageviews rose from five to twenty with three visitors in both windows",
-            "One practice question report still needs review"
-          ],
-          "reason": "The starter path was used. A click does not establish a signup or a purchase. More pages were viewed while the measured audience stayed the same size. Review the outstanding report and record whether the question needs a correction. Guest practice is outside the saved completion count.",
-          "evidence": [
-            "Daily interaction report",
-            "Visitor funnels",
-            "Production traffic reports",
-            "Question queue totals",
-            "Saved results by mode"
-          ]
-        }
-      ],
-      "publishedAt": "2026-11-25T22:02:48Z",
-      "coverage": {
-        "feedback": "available",
-        "development": "available",
-        "operations": "available",
-        "analytics": "changed",
-        "errors": "unavailable",
-        "practice": "unchanged"
-      },
-      "findings": [
-        {
-          "title": "One homepage visitor followed the free starter link",
-          "detail": "In the daily interaction window, the starter, Plus and Pro links each received one click. The setup link, demo and daily logs recorded zero interactions. One homepage visitor continued to the starter; the one About visitor did not open the demo.",
-          "why": "The starter path was used. A click does not establish a signup or a purchase.",
-          "evidence": [
-            "Daily interaction report",
-            "Visitor funnels"
-          ]
-        },
-        {
-          "title": "Pageviews rose from five to twenty with three visitors in both windows",
-          "detail": "The production traffic window ending 25 November at 07:00 Vietnam time counted twenty pageviews. The preceding window counted five.",
-          "why": "More pages were viewed while the measured audience stayed the same size.",
-          "evidence": [
-            "Production traffic reports"
-          ]
-        },
-        {
-          "title": "One practice question report still needs review",
-          "detail": "No new question reports or saved practice or mock completions were recorded in the day ending 26 November at 05:00 Vietnam time. One question report remains open.",
-          "why": "Review the outstanding report and record whether the question needs a correction. Guest practice is outside the saved completion count.",
-          "evidence": [
-            "Question queue totals",
-            "Saved results by mode"
-          ]
-        }
-      ],
-      "nextActions": [
-        {
-          "title": "Review the outstanding practice question report",
-          "status": "proposed"
-        }
-      ],
-      "impact": "changed"
     }
   ],
   "coverage": {
     "feedback": "available",
     "development": "available",
     "operations": "available",
-    "analytics": "changed",
+    "analytics": "unchanged",
     "errors": "unavailable",
     "practice": "unchanged"
   },
   "highlights": [
     {
-      "title": "No new visits after yesterday’s two About visitors",
-      "detail": "The production traffic report counted zero daily visitors and pageviews. The seven-day window ending at 07:00 Vietnam time recorded three visitors and seven pageviews. The separate interaction report counted zero homepage and About visitors, and zero tracked clicks or opens.",
-      "why": "No visitors entered either measured funnel today, so there is no new evidence to guide changes to the starter link or demo.",
+      "title": "A second consecutive day with zero production visitors",
+      "detail": "Daily traffic was zero visitors and zero pageviews for the day ending at 07:00 Vietnam time. The seven-day total held at three visitors and seven pageviews. In the separate daily interaction report, all tracked clicks and opens were zero.",
+      "why": "Nobody entered the homepage or About funnel, so neither path yielded new evidence for a change.",
       "evidence": [
         "Daily and weekly production traffic",
         "Daily interaction counts",
@@ -859,13 +848,13 @@
       ]
     },
     {
-      "title": "The practice review queue stayed empty",
-      "detail": "No question reports arrived and no saved practice or mock completions were recorded in the daily window. The practice page and health endpoint responded successfully.",
-      "why": "The previous review is complete and no new report needs an owner decision.",
+      "title": "No new practice reports or saved completions",
+      "detail": "The daily review found zero saved practice completions, zero saved mock completions and no new question reports. The review queue remains empty.",
+      "why": "The earlier question review is complete. No follow-up is due from that review.",
       "evidence": [
         "Question queue totals",
         "Saved completions by mode",
-        "Live site checks"
+        "Previous edition"
       ]
     }
   ],
