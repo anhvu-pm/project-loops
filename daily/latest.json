@@ -1,9 +1,68 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-14T02:51:03Z",
-  "date": "2026-12-14",
+  "publishedAt": "2026-12-15T02:35:42Z",
+  "date": "2026-12-15",
   "purpose": "Help working project managers decide what deserves attention across Project Loops.",
   "logs": [
+    {
+      "changes": [
+        {
+          "field": "What we learn",
+          "before": [
+            "Three consecutive days with zero recorded production visitors",
+            "The practice review queue remains empty"
+          ],
+          "after": [
+            "Four consecutive days with no recorded production visitors",
+            "No practice questions need review"
+          ],
+          "reason": "There were no visits from which to judge whether people can find the starter or open the demo. The earlier question review is complete and there is no new learner feedback to act on.",
+          "evidence": [
+            "Daily and weekly production traffic",
+            "Daily interaction counts",
+            "Visitor funnels",
+            "Previous edition",
+            "Question queue totals",
+            "Saved completions by mode",
+            "Recorded feedback"
+          ]
+        }
+      ],
+      "publishedAt": "2026-12-15T02:35:42Z",
+      "coverage": {
+        "feedback": "available",
+        "development": "available",
+        "operations": "available",
+        "analytics": "unchanged",
+        "errors": "unavailable",
+        "practice": "unchanged"
+      },
+      "findings": [
+        {
+          "title": "Four consecutive days with no recorded production visitors",
+          "detail": "The day ending at 07:00 Vietnam time had zero visitors and pageviews. The seven-day total held at three visitors and seven pageviews. The interaction report counted zero tracked clicks or opens. Neither the homepage nor About had a visitor in its daily funnel.",
+          "why": "There were no visits from which to judge whether people can find the starter or open the demo.",
+          "evidence": [
+            "Daily and weekly production traffic",
+            "Daily interaction counts",
+            "Visitor funnels",
+            "Previous edition"
+          ]
+        },
+        {
+          "title": "No practice questions need review",
+          "detail": "No new question reports arrived and the review queue was empty. The daily window recorded zero saved practice completions and zero saved mock completions.",
+          "why": "The earlier question review is complete and there is no new learner feedback to act on.",
+          "evidence": [
+            "Question queue totals",
+            "Saved completions by mode",
+            "Recorded feedback"
+          ]
+        }
+      ],
+      "nextActions": [],
+      "impact": "changed"
+    },
     {
       "changes": [
         {
@@ -749,64 +808,6 @@
       ],
       "nextActions": [],
       "impact": "changed"
-    },
-    {
-      "changes": [
-        {
-          "field": "What we learn",
-          "before": [
-            "The outstanding question report was dismissed",
-            "One About visitor opened the demo",
-            "Aggregate analytics now include weekly comparisons"
-          ],
-          "after": [
-            "The demo recorded no opens in the latest daily window",
-            "The practice review queue stayed empty"
-          ],
-          "reason": "The previous edition recorded one demo open. With one measured About visitor in each window, there is too little evidence to change the page. The previous review is complete and the queue requires no follow-up today.",
-          "evidence": [
-            "Daily interaction report",
-            "Visitor funnels",
-            "Previous edition",
-            "Question report totals",
-            "Saved results by mode",
-            "Practice page check"
-          ]
-        }
-      ],
-      "publishedAt": "2026-11-28T02:14:01Z",
-      "coverage": {
-        "feedback": "available",
-        "development": "available",
-        "operations": "available",
-        "analytics": "changed",
-        "errors": "unavailable",
-        "practice": "unchanged"
-      },
-      "findings": [
-        {
-          "title": "The demo recorded no opens in the latest daily window",
-          "detail": "One visitor reached About and none opened the demo. One visitor reached the homepage and none followed the starter link. All six tracked interaction counts were zero.",
-          "why": "The previous edition recorded one demo open. With one measured About visitor in each window, there is too little evidence to change the page.",
-          "evidence": [
-            "Daily interaction report",
-            "Visitor funnels",
-            "Previous edition"
-          ]
-        },
-        {
-          "title": "The practice review queue stayed empty",
-          "detail": "There were no new question reports or saved practice or mock completions in the daily window. The practice page responded during the site check.",
-          "why": "The previous review is complete and the queue requires no follow-up today.",
-          "evidence": [
-            "Question report totals",
-            "Saved results by mode",
-            "Practice page check"
-          ]
-        }
-      ],
-      "nextActions": [],
-      "impact": "changed"
     }
   ],
   "coverage": {
@@ -819,24 +820,24 @@
   },
   "highlights": [
     {
-      "title": "Three consecutive days with zero recorded production visitors",
-      "detail": "The day ending at 07:00 Vietnam time had zero visitors and pageviews. The seven-day window recorded three visitors and seven pageviews. The separate daily interaction report counted zero tracked clicks or opens and zero visitors to either the homepage or About.",
-      "why": "With nobody entering either path today, there is no new evidence for changing the starter link or demo.",
+      "title": "Four consecutive days with no recorded production visitors",
+      "detail": "The day ending at 07:00 Vietnam time had zero visitors and pageviews. The seven-day total held at three visitors and seven pageviews. The interaction report counted zero tracked clicks or opens. Neither the homepage nor About had a visitor in its daily funnel.",
+      "why": "There were no visits from which to judge whether people can find the starter or open the demo.",
       "evidence": [
         "Daily and weekly production traffic",
         "Daily interaction counts",
         "Visitor funnels",
-        "Previous editions"
+        "Previous edition"
       ]
     },
     {
-      "title": "The practice review queue remains empty",
-      "detail": "No question reports arrived and no saved practice or mock completions were recorded in the daily window. The practice page responded and the database health check passed.",
-      "why": "The earlier review is closed and no new report needs an owner decision.",
+      "title": "No practice questions need review",
+      "detail": "No new question reports arrived and the review queue was empty. The daily window recorded zero saved practice completions and zero saved mock completions.",
+      "why": "The earlier question review is complete and there is no new learner feedback to act on.",
       "evidence": [
         "Question queue totals",
         "Saved completions by mode",
-        "Live site checks"
+        "Recorded feedback"
       ]
     }
   ],
