@@ -1,9 +1,72 @@
 {
   "version": 1,
-  "publishedAt": "2026-12-31T02:46:14Z",
-  "date": "2026-12-31",
+  "publishedAt": "2027-01-01T02:52:46Z",
+  "date": "2027-01-01",
   "purpose": "Help working project managers decide what deserves attention across Project Loops.",
   "logs": [
+    {
+      "changes": [
+        {
+          "field": "What we learn",
+          "before": [
+            "No further visits recorded for the AI learning guide",
+            "No new starter or practice activity"
+          ],
+          "after": [
+            "The guide’s first pageview was the week’s only recorded visit",
+            "No new starter interactions or practice reports"
+          ],
+          "reason": "The guide is live. With one recorded pageview and no new reader feedback, there is too little evidence to choose a revision. The earlier question review is complete and the review queue is empty.",
+          "evidence": [
+            "Page traffic",
+            "Weekly production traffic",
+            "Live page check",
+            "Recorded feedback",
+            "Previous editions",
+            "Daily interaction counts",
+            "Visitor funnels",
+            "Saved completions by mode",
+            "Question queue totals"
+          ]
+        }
+      ],
+      "publishedAt": "2027-01-01T02:52:46Z",
+      "coverage": {
+        "feedback": "available",
+        "development": "available",
+        "operations": "available",
+        "analytics": "changed",
+        "errors": "unavailable",
+        "practice": "unchanged"
+      },
+      "findings": [
+        {
+          "title": "The guide’s first pageview was the week’s only recorded visit",
+          "detail": "The AI learning guide recorded no further visits for a second day. Sitewide traffic totaled one visitor and one pageview for the seven days ending at 07:00 Vietnam time, down from two visitors and two pageviews in the prior snapshot.",
+          "why": "The guide is live. With one recorded pageview and no new reader feedback, there is too little evidence to choose a revision.",
+          "evidence": [
+            "Page traffic",
+            "Weekly production traffic",
+            "Live page check",
+            "Recorded feedback",
+            "Previous editions"
+          ]
+        },
+        {
+          "title": "No new starter interactions or practice reports",
+          "detail": "The daily interaction report counted zero tracked clicks or opens and zero homepage or About visitors. There were zero saved practice completions, zero saved mock completions and no new question reports.",
+          "why": "The earlier question review is complete and the review queue is empty.",
+          "evidence": [
+            "Daily interaction counts",
+            "Visitor funnels",
+            "Saved completions by mode",
+            "Question queue totals"
+          ]
+        }
+      ],
+      "nextActions": [],
+      "impact": "changed"
+    },
     {
       "changes": [
         {
@@ -765,65 +828,6 @@
       ],
       "nextActions": [],
       "impact": "changed"
-    },
-    {
-      "changes": [
-        {
-          "field": "What we learn",
-          "before": [
-            "Seven-day traffic fell to two visitors and two pageviews",
-            "The practice review queue is empty"
-          ],
-          "after": [
-            "Six consecutive days with zero recorded visitors",
-            "No new practice reports or saved completions"
-          ],
-          "reason": "Neither the homepage nor About had a visitor in the daily report. The starter link and demo therefore had no visitors whose next step could be measured. The earlier question review is complete. No follow-up is due today.",
-          "evidence": [
-            "Daily and weekly production traffic",
-            "Previous editions",
-            "Daily interaction counts",
-            "Visitor funnels",
-            "Saved completions by mode",
-            "Question queue totals",
-            "Previous edition"
-          ]
-        }
-      ],
-      "publishedAt": "2026-12-17T02:28:46Z",
-      "coverage": {
-        "feedback": "available",
-        "development": "available",
-        "operations": "available",
-        "analytics": "unchanged",
-        "errors": "unavailable",
-        "practice": "unchanged"
-      },
-      "findings": [
-        {
-          "title": "Six consecutive days with zero recorded visitors",
-          "detail": "For the seven days ending at 07:00 Vietnam time, production traffic totaled two visitors and two pageviews. Both pageviews fell before the six quiet days. The daily interaction report counted zero tracked clicks or opens.",
-          "why": "Neither the homepage nor About had a visitor in the daily report. The starter link and demo therefore had no visitors whose next step could be measured.",
-          "evidence": [
-            "Daily and weekly production traffic",
-            "Previous editions",
-            "Daily interaction counts",
-            "Visitor funnels"
-          ]
-        },
-        {
-          "title": "No new practice reports or saved completions",
-          "detail": "The daily window recorded zero saved practice completions and zero saved mock completions. No new question reports arrived and the review queue was empty.",
-          "why": "The earlier question review is complete. No follow-up is due today.",
-          "evidence": [
-            "Saved completions by mode",
-            "Question queue totals",
-            "Previous edition"
-          ]
-        }
-      ],
-      "nextActions": [],
-      "impact": "changed"
     }
   ],
   "coverage": {
@@ -836,21 +840,21 @@
   },
   "highlights": [
     {
-      "title": "No further visits recorded for the AI learning guide",
-      "detail": "The guide remained live and recorded zero visitors and zero pageviews in the day ending at 07:00 Vietnam time, after one pageview in the preceding day. Sitewide traffic totaled two visitors and two pageviews for the week.",
-      "why": "The follow-up found no new reader feedback. One recorded visit gives too little evidence to decide whether the guide needs revision.",
+      "title": "The guide’s first pageview was the week’s only recorded visit",
+      "detail": "The AI learning guide recorded no further visits for a second day. Sitewide traffic totaled one visitor and one pageview for the seven days ending at 07:00 Vietnam time, down from two visitors and two pageviews in the prior snapshot.",
+      "why": "The guide is live. With one recorded pageview and no new reader feedback, there is too little evidence to choose a revision.",
       "evidence": [
         "Page traffic",
         "Weekly production traffic",
         "Live page check",
         "Recorded feedback",
-        "Previous edition"
+        "Previous editions"
       ]
     },
     {
-      "title": "No new starter or practice activity",
-      "detail": "The daily interaction report counted zero tracked clicks or opens and zero visitors to the homepage or About. Saved completions totaled zero in practice mode and zero in mock mode.",
-      "why": "No new question reports arrived and the practice review queue is empty.",
+      "title": "No new starter interactions or practice reports",
+      "detail": "The daily interaction report counted zero tracked clicks or opens and zero homepage or About visitors. There were zero saved practice completions, zero saved mock completions and no new question reports.",
+      "why": "The earlier question review is complete and the review queue is empty.",
       "evidence": [
         "Daily interaction counts",
         "Visitor funnels",
